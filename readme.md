@@ -50,6 +50,6 @@ This project uses cmake. To build, create a folder for output files. We called t
 
 run `cmake -S . -B output_folder` to do initial cmake generation for first-time setup, then, to build the project, run `cmake --build output_folder`
 
-Output executables will appear in output_folder, depending on the build system cmake decided to use.
-Windows: output_folder/Debug/...
-Linux: TBD
+Output executables will appear in output_folder, depending on the build system cmake decided to use.  
+Windows: output_folder/Debug/...  
+Linux: TBD  
